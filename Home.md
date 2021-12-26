@@ -1,14 +1,14 @@
 TEAM 13
-1. Shrihari G H 
-   Koppal
-   Playing Chess
-2.Lohit C K
-   Koppal
-   Arts
-3.Shantveerayya R 
+* 1.Shrihari G H 
+  Koppal
+  Playing Chess
+* 2.Lohit C K
+  Koppal
+  Arts
+* 3.Shantveerayya R 
   Shivamogga
   Playing Cricket
-4.Premkumar P S 
+* 4.Premkumar P S 
   Shivamogga
   Travelling
 
