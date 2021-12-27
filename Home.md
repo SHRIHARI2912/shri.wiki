@@ -5,7 +5,7 @@ TEAM 13
 
 * 2.Lohit C K
   Koppal
-  Badminton
+  Batminton
 
 * 3.Shantveerayya R 
   Jamkandi
@@ -19,6 +19,6 @@ TEAM 13
 |Sl.No|Names |Address|Hobbies|
 |-----|------|-------|-------|
 |1|Shrihari|Koppal|Chess|
-|2|Lohit|Koppal|badminton|
+|2|Lohit|Koppal|batminton|
 |3|Shantveerayya|jamkandi|Cricket|
 |4|Premkumar|bagalkot|khoko|
